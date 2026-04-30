@@ -1,0 +1,14 @@
+<library path="rmcs_aftereffect_visualization">
+  <class type="rmcs_aftereffect_visualization::BeltDistanceRecorder" base_class_type="rmcs_executor::Component">
+    <description>Converts dual belt multi-turn angles into actual belt travel with down-positive sign convention.</description>
+  </class>
+  <class type="rmcs_aftereffect_visualization::SrewAngleRecorder" base_class_type="rmcs_executor::Component">
+    <description>Converts force screw multi-turn angle into screw displacement and spring elongation using dart guidance conventions.</description>
+  </class>
+  <class type="rmcs_aftereffect_visualization::ForceRecorder" base_class_type="rmcs_executor::Component">
+    <description>Records dart aftereffect snapshots on each fire trigger, including belt distance, force sensor values, and screw displacement.</description>
+  </class>
+  <class type="rmcs_aftereffect_visualization::VisualizationCore" base_class_type="rmcs_executor::Component">
+    <description>Loads markdown sample data, selects acceleration-jump segments, low-pass filters them with rmcs_core::filter::LowPassFilter, and saves PNG plots.</description>
+  </class>
+</library>
